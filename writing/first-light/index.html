@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Light</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmun-serif.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK:wght@400;700&family=Noto+Serif+SC:wght@400;700&display=swap">
+<style>
+  @font-face {
+    font-family: "CM Latin";
+    src: url("https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmunrm.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    unicode-range: U+0000-00FF, U+0100-017F, U+2010-2013;
+  }
+  @font-face {
+    font-family: "CM Latin";
+    src: url("https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmunti.woff") format("woff");
+    font-weight: normal;
+    font-style: italic;
+    unicode-range: U+0000-00FF, U+0100-017F, U+2010-2013;
+  }
+  @font-face {
+    font-family: "CM Latin";
+    src: url("https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmunbx.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    unicode-range: U+0000-00FF, U+0100-017F, U+2010-2013;
+  }
+
+  :root {
+    --paper: #fbfaf6;
+    --ink: #1b1b1b;
+    --muted: #8a8780;
+    --campari: #c8322b;
+    --serif-en: "Computer Modern Serif", "CMU Serif", "Latin Modern Roman", Georgia, serif;
+    --serif-zh: "Chiron Sung HK", "Noto Serif SC", "Songti SC", serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { background: var(--paper); }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: "CM Latin", var(--serif-zh);
+    font-size: 18px;
+    line-height: 1.95;
+    text-rendering: optimizeLegibility;
+  }
+
+  main {
+    max-width: 33em;
+    margin: 0 auto;
+    padding: 12vh 1.5em 16vh;
+  }
+
+  figure {
+    margin: 0 auto 4.5em;
+    max-width: 26em;
+    text-align: center;
+  }
+
+  .cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 18em;
+    min-height: min(78vh, 44em);
+    margin: 0 auto 6em;
+  }
+
+  .cover img { display: block; height: auto; }
+
+  .c-7 { width: 5.2em; margin-top: 4vh; }
+
+  .c-rel { width: 9.5em; margin-top: auto; }
+
+  .c-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    width: 100%;
+    margin-top: auto;
+  }
+
+  .c-foot img { height: 0.72em; width: auto; opacity: 0.85; }
+
+  figure.drink {
+    margin-top: 7em;
+    margin-bottom: 0;
+  }
+
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 2px;
+  }
+
+  figcaption {
+    margin-top: 1.4em;
+    font-family: var(--serif-en);
+    font-size: 0.72em;
+    line-height: 1.7;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+
+  figcaption .credit {
+    display: block;
+    margin-top: 0.8em;
+    font-style: italic;
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 4em;
+  }
+
+  .number {
+    font-family: var(--serif-en);
+    font-size: 0.85em;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+
+  h1 {
+    margin: 0.2em 0 1.6em;
+    font-family: var(--serif-en);
+    font-weight: normal;
+    font-size: 2.4em;
+    line-height: 1.2;
+  }
+
+  blockquote {
+    margin: 0 auto;
+    max-width: 20em;
+    font-family: var(--serif-en);
+    font-style: italic;
+    font-size: 0.95em;
+    line-height: 1.6;
+  }
+
+  blockquote cite {
+    display: block;
+    margin-top: 0.6em;
+    font-style: normal;
+    font-size: 0.8em;
+    color: var(--muted);
+    letter-spacing: 0.03em;
+  }
+
+  blockquote cite i { font-style: italic; }
+
+  h2 {
+    margin: 4.2em 0 1.8em;
+    text-align: center;
+    font-family: var(--serif-en);
+    font-weight: bold;
+    font-size: 1.15em;
+  }
+
+  h2::after {
+    content: "";
+    display: block;
+    width: 5px;
+    height: 5px;
+    margin: 0.9em auto 0;
+    border-radius: 50%;
+  }
+
+  h2.red::after { background: var(--campari); }
+
+  h2.distilled::after { box-shadow: inset 0 0 0 1px var(--campari); }
+
+  h2.air::after { background: var(--campari); opacity: 0.22; }
+
+  p {
+    margin: 0 0 0.75em;
+    text-align: justify;
+    text-justify: inter-character;
+  }
+
+  .en { font-family: var(--serif-en); }
+
+  .break {
+    margin: 2.8em 0;
+    text-align: center;
+    color: var(--muted);
+    letter-spacing: 1em;
+  }
+
+  footer {
+    margin-top: 6em;
+    text-align: center;
+    font-family: var(--serif-en);
+    font-size: 0.8em;
+    color: var(--muted);
+    letter-spacing: 0.1em;
+  }
+
+  footer a.home {
+    display: inline-block;
+    margin-top: 1.2em;
+    color: var(--muted);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  footer a.home:hover { border-bottom-color: var(--muted); }
+
+  @media (max-width: 520px) {
+    body { font-size: 16.5px; }
+    main { padding-top: 8vh; }
+    h1 { font-size: 1.7em; }
+  }
+
+  @media print {
+    html { background: #fff; }
+    main { padding: 0; }
+    figure, h2 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+  <section class="cover" aria-label="The Old Man, Menu No. 7 “Relations”, 2025/2026">
+    <img class="c-7" src="cover-7.png" alt="7">
+    <img class="c-rel" src="cover-relations.png" alt="“Relations”">
+    <div class="c-foot">
+      <img src="cover-oldman.png" alt="The Old Man">
+      <img src="cover-year.png" alt="2025/2026">
+    </div>
+  </section>
+
+  <header>
+    <div class="number">{7}</div>
+    <h1>First Light</h1>
+    <blockquote>
+      <span class="en">Isn’t it pretty to think so?</span>
+      <cite>— Ernest Hemingway, <i>The Sun Also Rises</i></cite>
+    </blockquote>
+  </header>
+
+  <h2 class="red">Red</h2>
+  <p>“我以为它会更好看一点”，她说，“至少不是这种红吧。”</p>
+  <p>“太红了吗？”</p>
+  <p>“你会觉得First Light是一杯红色的酒吗？”</p>
+  <p>“你看到写着Campari，你没有想过它是红色的吗？”</p>
+  <p>她没有接话。</p>
+  <p>她想到多年前第一次见到他的时候，她和他对视的时候，坠入一小片漆黑的星光粼粼的海洋。他的虹膜是深琥珀色，像一颗糖，像一个星球，像一颗星球糖。她不确定自己有没有愣了一秒钟。</p>
+
+  <h2 class="distilled">Distilled</h2>
+  <p>“你知道我对酒没有研究。”</p>
+  <p>“上个礼拜你刚说过我给你调的酒太苦。”</p>
+  <p>“Campari？”她似乎真的很疑惑。</p>
+  <p>“你问了，还很认真地说你再也不喝这个酒了。”</p>
+  <p>“我不记得了。”</p>
+  <p>“你什么都不记得。”</p>
+  <p>她笑了一下，眼神向下，停在自己的鼻尖。</p>
+  <p>不知道从什么时候开始，她不再记得一些事情。最近搬家的时候，整理出来散落各处的纸片。有些不记得什么时候写下来的，有些写了日期，但读起来好像上辈子的事一样。她发现人甚至无法共情一年前的自己。</p>
+  <p>不记得也好。记得的人比较累。把记忆外包，储存在别人的大脑里，自己的心就不必受到挂累。做那个不给予共情，什么都不记得的人总是更潇洒，更安全一些。这是他走的时候教她的。</p>
+  <p>她以前是记得的。他喜欢什么，不喜欢什么。他手机相册从来不删，他总是把腿以一种扭曲的姿势盘起来打游戏还嘲笑她腿短，他吃辛拉面一定要是韩国产的。这些东西存在她脑子里久了，有时候他也忘了。她有时觉得自己的脑海里那个形象面目模糊，似乎是某年某日建档出来的，后来再未更新过。也许这个形象在她遇见他的第一天起就被想像出来了。</p>
+  <p>“如果Campari真那么苦，我肯定是记得的。”她的眼神从鼻尖延伸出去，聚焦在那杯酒上的白色泡沫。</p>
+  <p>“<span class="en">If you say so.</span>”对面的人耸了耸肩。</p>
+
+  <h2 class="air">Air</h2>
+  <p>她拿起酒杯喝了一口。酒杯外沁了一些水珠，她不喜欢这种湿湿的手感。</p>
+  <p>她不明白为什么很多酒上都要做一层泡沫。如果像奶盖一样绵密就算了，偏偏是像洗洁精泡泡一样的密度。触到味蕾之前先未经允许，密密麻麻地爬上唇边，像爬山虎入侵失守的院墙，痒痒的，湿湿的，像手指触碰到浸满水珠的杯壁。“<span class="en">disturbing</span>”，她想。</p>
+  <p>“怎么样？”对面的人问，“苦吗？”</p>
+  <p>“还可以，比它长得好喝。不过Campari确实是苦的，”她唇边还留有一些未消散的泡沫，“它原本就那么苦，人非要放点糖浆来中和，加点泡沫来掩盖。如果不想吃苦，就不要用这个酒不就好了。”</p>
+  <p>“Campari其实含糖量不低，而且有柑橘的香味，就像嚼橙皮，所以也不是纯苦。”对面的人说，“算了算了，说那么多你又记不住，还是不要浪费力气了。”</p>
+  <p>“我是说它俩不搭，很甜的糖浆和很苦的酒非要搭配在一起。我只感觉入口很甜，回味很苦，完全没有办法融合。”</p>
+  <p>对面的人拿过去尝了一口，看着她说：“我早说过了，你的味蕾太原始，还没进化出一根blend不同味道的神经。我觉得它蛮balance的，我还能喝出一些草莓味。”</p>
+  <p>她没有否认。她在伦敦的时候，中午总是去吃 Tesco 的 meal deal，在工位啃着从冰箱里刚拿出来的三明治的时候，总是在想他是不是在做饭。他不能忍受无聊冰冷的白人饭，会为了一碗面炒半个小时的酱，而她懒到用微波炉做蒸蛋就可以糊弄一餐。</p>
+
+  <div class="break" aria-hidden="true">·</div>
+
+  <p>他们第一次说话是在七号楼的走廊里。晚上十一点半，走廊尽头的灯坏了一盏，一直在闪。他说他煮的泡面很好吃，而她刚好非常饿。</p>
+  <p>他垂着眼睛，他说：“你要不要来试试看？”</p>
+  <p>在她的耳闻里，他是那种她会绕开走的她觉得危险的人。她知道的，但那一秒她忘了。她只看到他瞳孔里有一束光，不确定是走廊里的哪一盏，从他长长的、没有弧度的睫毛直直地扫落下去。</p>
+  <p>“怎么样？”他问。</p>
+  <p>“还可以，比它长得好吃。”她呛了一口，看着红色的汤，“好辣。”</p>
+  <p>“辛拉面，”他指了指包装袋，“当然是辣的。”</p>
+
+  <figure class="drink">
+    <img src="first-light.jpg" alt="First Light cocktail: red Campari base with a white foam top">
+    <figcaption>
+      <span class="credit">Images: The Old Man Hong Kong, Menu No. 7 “Relations”</span>
+    </figcaption>
+  </figure>
+
+  <footer>2026.11.29<br><a class="home" href="/">← shijiaa</a></footer>
+
+</main>
+</body>
+</html>

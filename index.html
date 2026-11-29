@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shijiaa</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmun-serif.css">
+<style>
+  :root {
+    --paper: #fbfaf6;
+    --ink: #1b1b1b;
+    --muted: #8a8780;
+    --campari: #c8322b;
+    --serif-en: "Computer Modern Serif", "CMU Serif", "Latin Modern Roman", Georgia, serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { background: var(--paper); }
+
+  body {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--serif-en);
+    font-size: 18px;
+    line-height: 1.7;
+    text-rendering: optimizeLegibility;
+  }
+
+  main {
+    max-width: 30em;
+    margin: 0 auto;
+    padding: 22vh 1.5em 16vh;
+  }
+
+  h1 {
+    margin: 0 0 3.5em;
+    font-weight: normal;
+    font-size: 2em;
+  }
+
+  h2 {
+    margin: 0 0 1.2em;
+    font-size: 0.8em;
+    font-weight: normal;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  ul { list-style: none; margin: 0; padding: 0; }
+
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 1em;
+    margin-bottom: 0.6em;
+  }
+
+  li a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+
+  li a:hover { border-bottom-color: var(--campari); }
+
+  li .rule {
+    flex: 1;
+    border-bottom: 1px dotted #cfccc4;
+    transform: translateY(-0.3em);
+  }
+
+  li time {
+    font-size: 0.8em;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>shijiaa</h1>
+
+  <h2>Writing</h2>
+  <ul>
+    <li>
+      <a href="writing/first-light/">First Light</a>
+      <span class="rule" aria-hidden="true"></span>
+      <time datetime="2026-11-29">2026.11.29</time>
+    </li>
+  </ul>
+</main>
+</body>
+</html>
