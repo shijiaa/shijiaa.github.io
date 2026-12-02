@@ -9,6 +9,21 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+Sung+HK&family=Noto+Serif+SC&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmun-serif.css">
 <style>
+  @font-face {
+    font-family: "CM Latin";
+    src: url("https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmunrm.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    unicode-range: U+0000-00FF, U+0100-017F, U+2010-2013;
+  }
+  @font-face {
+    font-family: "CM Latin";
+    src: url("https://cdn.jsdelivr.net/gh/aaaakshat/cm-web-fonts@latest/font/Serif/cmunti.woff") format("woff");
+    font-weight: normal;
+    font-style: italic;
+    unicode-range: U+0000-00FF, U+0100-017F, U+2010-2013;
+  }
+
   :root {
     --paper: #fbfaf6;
     --ink: #1b1b1b;
@@ -25,7 +40,7 @@
   body {
     margin: 0;
     color: var(--ink);
-    font-family: var(--serif-en), var(--serif-zh);
+    font-family: "CM Latin", var(--serif-zh);
     font-size: 18px;
     line-height: 1.7;
     text-rendering: optimizeLegibility;
